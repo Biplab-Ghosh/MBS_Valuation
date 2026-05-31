@@ -1,0 +1,3 @@
+Write a detailed instructions for Clude Code based on following permission level:
+
+claude --dangerously-skip-permissions
